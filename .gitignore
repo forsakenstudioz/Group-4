@@ -1,0 +1,10 @@
+__pycache__/
+progress.json
+durations.json
+library.json
+qbank/
+thumbs/
+uploads/
+pdf_backups/
+pdf_saved/
+*.log

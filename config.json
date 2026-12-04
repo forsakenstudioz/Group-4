@@ -1,5 +1,8 @@
 {
-  "videos_dir": "D:\\TubeGrab Videos\\New",
-  "port": 5500,
-  "library_dir": "D:\\Group 4 all thing\\Group 4 Study\\Resources"
+ "videos_dir": "D:\\TubeGrab Videos\\New",
+ "port": 5500,
+ "library_dir": "D:\\Group 4 all thing\\Group 4 Study\\Resources",
+ "extra_dirs": [
+  "D:\\Group 4 all thing\\Resources\\Technical"
+ ]
 }

@@ -19,3 +19,10 @@ An offline-first study app for TNPSC Group 4, built around your own downloaded v
 - `tracker/Group4 Study Tracker.xlsx`: 4 hours/day Excel plan with progress charts
 
 Your progress, question bank and uploads stay on your computer (they are in `.gitignore`).
+
+
+## CTS update (Dec 2026)
+- Home and "CTS plan" now show the 117-day TNPSC Combined Technical Services plan (Electrical Paper II + GS + Aptitude + Tamil qualifier, 4 h/day).
+- Paper II PDFs are linked per session. Put your Technical folder in `config.json` under `extra_dirs`
+  (example: `"extra_dirs": ["D:\\Group 4 all thing\\Resources\\Technical"]`). Folder names must look like `UNIT - 01 ...` and files `01. ...pdf`.
+- `tracker/CTS Study Tracker.xlsx` is the editable Excel version of the same plan. The old Group 4 plan is under More > Old Group 4 plan.

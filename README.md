@@ -19,3 +19,8 @@ An offline-first study app for TNPSC Group 4, built around your own downloaded v
 - `tracker/Group4 Study Tracker.xlsx`: 4 hours/day Excel plan with progress charts
 
 Your progress, question bank and uploads stay on your computer (they are in `.gitignore`).
+
+## CTS version (branch `cts-hub`)
+Same look as the Group 4 Study Hub, with the 117-day TNPSC Combined Technical Services plan from 7 Dec 2026 (4 h/day).
+Home and CTS plan follow `tracker/CTS Study Tracker.xlsx`; Electrical sessions open the Technical PDFs by unit.
+Set `library_dir` in `config.json` to your Technical folder. `main` keeps the original Group 4 app.

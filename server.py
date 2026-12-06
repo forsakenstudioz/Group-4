@@ -608,21 +608,16 @@ def lib_scan():
             return
         LIB["scanning"] = True
     root, items, by_id, skipped = lib_dir(), [], {}, 0
-    roots = [(root, "")] if root and os.path.isdir(root) else []
-    for xd in (CFG.get("extra_dirs") or []):
-        xd = os.path.abspath(xd)
-        if os.path.isdir(xd) and xd != root:
-            roots.append((xd, os.path.basename(xd.rstrip("\\/")) + "/"))
     try:
-        for root_, pre in roots:
-            for dp, dns, fns in os.walk(root_):
+        if root and os.path.isdir(root):
+            for dp, dns, fns in os.walk(root):
                 dns.sort()
                 for fn in sorted(fns):
                     full = os.path.join(dp, fn)
                     if not fn.lower().endswith(".pdf"):
                         skipped += 1
                         continue
-                    rel = pre + os.path.relpath(full, root_).replace(os.sep, "/")
+                    rel = os.path.relpath(full, root).replace(os.sep, "/")
                     xid = "L" + hashlib.sha1(rel.encode("utf-8")).hexdigest()[:10]
                     try:
                         sz = os.path.getsize(full)
